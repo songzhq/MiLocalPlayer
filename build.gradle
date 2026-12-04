@@ -1,0 +1,4 @@
+// 插件版本统一在根工程声明；模块里只写 id，不写 version
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

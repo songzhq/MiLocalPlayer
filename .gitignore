@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+
+# 签名密钥与口令：绝不提交
+keystore.properties
+*.jks
+*.keystore
+keystore/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio 产物（发布用的 APK 统一放 releases/，旧版本请删除）
+*.apk
+!releases/*.apk
+captures/
+.externalNativeBuild/
+.cxx/

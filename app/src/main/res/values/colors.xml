@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0B0D</color>
+    <color name="card">#1C1C20</color>
+    <color name="card_light">#2A2A30</color>
+    <color name="accent">#FF6900</color>
+    <color name="accent_dim">#C24F00</color>
+    <color name="text">#FFFFFF</color>
+    <color name="text2">#B8B8B8</color>
+    <color name="text3">#808080</color>
+    <color name="panel">#F0141416</color>
+    <color name="overlay">#99000000</color>
+    <color name="track">#33FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

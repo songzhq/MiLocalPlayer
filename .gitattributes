@@ -1,0 +1,8 @@
+# 仓库内统一使用 LF，检出时按平台处理；shell 脚本任何平台都必须保持 LF，否则 Linux / macOS 上无法执行
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.apk binary
